@@ -1,8 +1,8 @@
 # main links links
 main:
 
-  - title: "Miscellaneous"
-    url: /Miscellaneous/    
-    
-  - title: "Contact"
-    url: /Contact/
+  # - title: "Miscellaneous"
+  #   url: /Miscellaneous/
+
+  # - title: "Contact"
+  #   url: /Contact/
