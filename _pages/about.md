@@ -19,7 +19,7 @@ My research interests focus on efficient learning and generative models in the f
 
 Besides research, I also enjoy hiking, jogging and playing football a lot.
 
-Please find my CV [here](../files/CV.pdf?v=20261203 "Hao Zhou's CV"){:target="_blank"}.
+Please find my CV [here](../files/CV.pdf "Hao Zhou's CV"){:target="_blank"}.
 
 
 # Education
