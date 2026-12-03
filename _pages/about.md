@@ -30,7 +30,7 @@ Please find my CV [here](../files/CV.pdf "Hao Zhou's CV"){:target="_blank"}.
 
 **Training Multi-Turn Chest X-ray Agents under Low Disease Prevalence** \
 **Hao Zhou**, Xiaojun Shan, Yueh Z Lee, Zhijian Liu \
-*In submission* \| [Paper](../files/Chest_Xray_Agent_Preprint.pdf){:target="_blank"}
+*In submission* \| [Paper](../files/preprint_cvpr.pdf){:target="_blank"}
 
 **Retrieval is Not Enough: Enhancing RAG Reasoning through Test-Time Critique and Optimization** \
 Jiaqi Wei\*, **Hao Zhou**\*, Xiang Zhang, Di Zhang, Zijie Qiu, Wei Wei, Jinzhe Li, Wanli Ouyang, Siqi Sun \
