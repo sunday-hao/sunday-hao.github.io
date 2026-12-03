@@ -12,7 +12,7 @@ redirect_from:
 
 # About
 
-I received my B.Eng. in Automation from South China University of Technology in 2026. I am currently a visiting student at SphereLab, CUHK, advised by [Prof. Weiyang Liu](https://wyliu.com/). Previously, I was a research intern at Z-Lab, UCSD under [Prof. Zhijian Liu](https://zhijianliu.com/). My research interests include efficient LLM training.
+I received my B.Eng. in Automation from South China University of Technology in 2026. I am currently a visiting student at SphereLab, CUHK, advised by [Prof. Weiyang Liu](https://wyliu.com/). Previously, I was a research intern at Z-Lab, UCSD under [Prof. Zhijian Liu](https://zhijianliu.com/). My research interests include efficient LLM post-training and architecture.
 <!--
 My research interests focus on efficient learning and generative models in the fields of Computer Vision, Natural Language Processing.
 -->
