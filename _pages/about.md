@@ -36,6 +36,14 @@ Please find my CV [here](../files/CV_Hao.pdf "Hao Zhou's CV"){:target="_blank"}.
 Jiaqi Wei\*, **Hao Zhou**\*, Xiang Zhang, Di Zhang, Zijie Qiu, Wei Wei, Jinzhe Li, Wanli Ouyang, Siqi Sun \
 *Conference on Neural Information Processing Systems (NeurIPS), 2025* \| [arXiv](https://arxiv.org/abs/2504.14858){:target="_blank"} \| [Code](https://github.com/upup-wei/RAG-ReasonAlignment){:target="_blank"}
 
+# Personal Projects
+
+**Real-Time Object Detection on Edge GPUs** (2023) \
+Trained a YOLOv5 detector and deployed it on an NVIDIA Jetson with TensorRT-optimized inference, integrated into a robotic system.
+
+**AI Glasses with Local VLM Inference** (2025) \
+Ran a quantized Qwen2.5-VL-3B on my personal computer with llama.cpp, using a wirelessly connected camera so the model describes the scene it sees.
+
 # Honors and Awards
 
 - Bronze Prize, One-Shot Industrial Defect Segmentation Challenge (ECCV 2024)
